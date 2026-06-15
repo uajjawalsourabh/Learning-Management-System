@@ -1,0 +1,26 @@
+question_no,question,option_a,option_b,option_c,option_d,correct_answer
+1,Which command is used to grant privileges in MySQL?,CREATE,INSERT,GRANT,REVOKE,C
+2,Which MySQL function is used to find the minimum value in a column?,COUNT(),SUM(),MIN(),AVG(),C
+3,"In MySQL, which function is used to convert a string to uppercase?",UPPER(),UPPERCASE(),UCASE(),CONVERT(),A
+4,What is the function of the MySQL command UPDATE?,Adds new records,Deletes records,Modifies existing records,Retrieves data,C
+5,What is the purpose of the MySQL command DESC?,Displays table structure,Deletes a table,Modifies records,Retrieves data,A
+6,The datatype best suited to store currency values,INT,DECIMAL,DOUBLE,FLOAT,B
+7,Which clause is used to specify a condition while retrieving data in MySQL?,WHERE,FROM,HAVING,GROUP BY,A
+8,Which command is used to delete records from a MySQL table?,DELETE,DROP,REMOVE,TRUNCATE,A
+9,Which MySQL data type would you use for storing a date?,DATE,VARCHAR,INT,BOOLEAN,A
+10,Which MySQL function is used to find the highest value in a column?,COUNT(),SUM(),AVG(),MAX(),D
+11,"In MySQL, what does the DROP command do?",Adds a new table,Deletes a table,Modifies structure,Retrieves data,B
+12,Which operation is allowed in a join view?,UPDATE,INSERT,DELETE,All of these,D
+13,Which command is used to change the name of a table in MySQL?,CHANGE,RENAME,MODIFY,UPDATE,B
+14,What is the purpose of the MySQL command TRUNCATE?,Adds records,Deletes all records,Modifies records,Retrieves data,B
+15,Which MySQL data type is used to store variable-length strings?,CHAR,INT,VARCHAR,TEXT,C
+16,Which MySQL command is used to delete a database?,REMOVE DATABASE,DROP DATABASE,DELETE DATABASE,ERASE DATABASE,B
+17,Which is not a built in aggregate function in SQL?,avg,max,total,count,C
+18,What is the default port number for MySQL?,80,1433,3306,5432,C
+19,In which state one gathers and lists all necessary fields for database design project?,Data Definition,Data Refinement,Establishing Relationship,None of these,A
+20,Which of the following is not considered as an error in JavaScript?,Syntax error,Missing semicolons,Division by zero,All of these,C
+21,Which keyword is used to create a new table in MySQL?,CREATE,INSERT,UPDATE,ALTER,A
+22,Which MySQL command is used to create a new user?,CREATE USER,INSERT USER,ADD USER,NEW USER,A
+23,Which command is used to retrieve data from a MySQL database?,CREATE,INSERT,SELECT,DELETE,C
+24,Which statement is used to update existing records in a MySQL table?,UPDATE,MODIFY,CHANGE,SET,A
+25,Which statement is used to insert new records into a MySQL table?,CREATE,INSERT,SELECT,DELETE,B

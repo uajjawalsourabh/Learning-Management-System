@@ -1,0 +1,26 @@
+trade_name,subject_name,question_type,question,option_a,option_b,option_c,option_d,correct_answer,difficulty,marks,negative_marks,explanation
+CITS - Computer Software Application,MySQL,mcq,Which command is used to grant privileges in MySQL?,CREATE,INSERT,GRANT,REVOKE,C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,Which MySQL function is used to find the minimum value in a column?,COUNT(),SUM(),MIN(),AVG(),C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,"In MySQL, which function is used to convert a string to uppercase?",UPPER(),UPPERCASE(),UCASE(),CONVERT(),A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,What is the function of the MySQL command UPDATE?,Adds new records,Deletes records,Modifies existing records,Retrieves data,C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,What is the purpose of the MySQL command DESC?,Displays table structure,Deletes a table,Modifies records,Retrieves data,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,The datatype best suited to store currency values,INT,DECIMAL,DOUBLE,FLOAT,B,easy,1,0,Correct answer is option B.
+CITS - Computer Software Application,MySQL,mcq,Which clause is used to specify a condition while retrieving data in MySQL?,WHERE,FROM,HAVING,GROUP BY,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,Which command is used to delete records from a MySQL table?,DELETE,DROP,REMOVE,TRUNCATE,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,Which MySQL data type would you use for storing a date?,DATE,VARCHAR,INT,BOOLEAN,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,Which MySQL function is used to find the highest value in a column?,COUNT(),SUM(),AVG(),MAX(),D,easy,1,0,Correct answer is option D.
+CITS - Computer Software Application,MySQL,mcq,"In MySQL, what does the DROP command do?",Adds a new table,Deletes a table,Modifies structure,Retrieves data,B,easy,1,0,Correct answer is option B.
+CITS - Computer Software Application,MySQL,mcq,Which operation is allowed in a join view?,UPDATE,INSERT,DELETE,All of these,D,easy,1,0,Correct answer is option D.
+CITS - Computer Software Application,MySQL,mcq,Which command is used to change the name of a table in MySQL?,CHANGE,RENAME,MODIFY,UPDATE,B,easy,1,0,Correct answer is option B.
+CITS - Computer Software Application,MySQL,mcq,What is the purpose of the MySQL command TRUNCATE?,Adds records,Deletes all records,Modifies records,Retrieves data,B,easy,1,0,Correct answer is option B.
+CITS - Computer Software Application,MySQL,mcq,Which MySQL data type is used to store variable-length strings?,CHAR,INT,VARCHAR,TEXT,C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,Which MySQL command is used to delete a database?,REMOVE DATABASE,DROP DATABASE,DELETE DATABASE,ERASE DATABASE,B,easy,1,0,Correct answer is option B.
+CITS - Computer Software Application,MySQL,mcq,Which is not a built in aggregate function in SQL?,avg,max,total,count,C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,What is the default port number for MySQL?,80,1433,3306,5432,C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,In which state one gathers and lists all necessary fields for database design project?,Data Definition,Data Refinement,Establishing Relationship,None of these,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,Which of the following is not considered as an error in JavaScript?,Syntax error,Missing semicolons,Division by zero,All of these,C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,Which keyword is used to create a new table in MySQL?,CREATE,INSERT,UPDATE,ALTER,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,Which MySQL command is used to create a new user?,CREATE USER,INSERT USER,ADD USER,NEW USER,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,Which command is used to retrieve data from a MySQL database?,CREATE,INSERT,SELECT,DELETE,C,easy,1,0,Correct answer is option C.
+CITS - Computer Software Application,MySQL,mcq,Which statement is used to update existing records in a MySQL table?,UPDATE,MODIFY,CHANGE,SET,A,easy,1,0,Correct answer is option A.
+CITS - Computer Software Application,MySQL,mcq,Which statement is used to insert new records into a MySQL table?,CREATE,INSERT,SELECT,DELETE,B,easy,1,0,Correct answer is option B.
